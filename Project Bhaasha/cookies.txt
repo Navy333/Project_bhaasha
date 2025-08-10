@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.google.com	TRUE	/	FALSE	1999999999	NID	525=M22gdupB8cilHrFq4e9K4ElwgCf5eOK-z3rvgVfjtK_TuJymK22JBf2p2Oo5gPm5KnXSQ_vfmvJV_V4MgMQCuropOTvOlu86DK-bDBh8y0Mmiu2IEiGIaDNC6JP1Oy1Jcfrpfss8kdfMucc4T410PxuBcpNHcmzfUXVtCYEWY2d-RIPHrtkaH7wVutxESuIbrQ
+
